@@ -1805,7 +1805,7 @@
 				<property name="ArtLogo1">$INFO[Container(1001).ListItemPosition(0).Art(clearlogo)]</property>
 				<property name="ArtLogo2">$INFO[Container(1001).ListItemPosition(1).Art(clearlogo)]</property>
 				<property name="ArtLogo3">$INFO[Container(1001).ListItemPosition(2).Art(clearlogo)]</property>
-				<onclick>$INFO[Skin.String(1000-WidgetAction-1)]</onclick>
+				<onclick>ActivateWindow($INFO[Skin.String(1000-WidgetAction-1)],$INFO[Skin.String(1000-WidgetList-1)],return)</onclick>
 			</item>
 			<item>
 				<label>$INFO[Skin.String(1000-WidgetLabel-2)]</label>
@@ -1850,7 +1850,7 @@
 				<property name="ArtLogo1">$INFO[Container(1002).ListItemPosition(0).Art(clearlogo)]</property>
 				<property name="ArtLogo2">$INFO[Container(1002).ListItemPosition(1).Art(clearlogo)]</property>
 				<property name="ArtLogo3">$INFO[Container(1002).ListItemPosition(2).Art(clearlogo)]</property>
-				<onclick>$INFO[Skin.String(1000-WidgetAction-2)]</onclick>
+				<onclick>ActivateWindow($INFO[Skin.String(1000-WidgetAction-2)],$INFO[Skin.String(1000-WidgetList-2)],return)</onclick>
 			</item>
 			<item>
 				<label>$INFO[Skin.String(1000-WidgetLabel-3)]</label>
@@ -1895,7 +1895,7 @@
 				<property name="ArtLogo1">$INFO[Container(1003).ListItemPosition(0).Art(clearlogo)]</property>
 				<property name="ArtLogo2">$INFO[Container(1003).ListItemPosition(1).Art(clearlogo)]</property>
 				<property name="ArtLogo3">$INFO[Container(1003).ListItemPosition(2).Art(clearlogo)]</property>
-				<onclick>$INFO[Skin.String(1000-WidgetAction-3)]</onclick>
+				<onclick>ActivateWindow($INFO[Skin.String(1000-WidgetAction-3)],$INFO[Skin.String(1000-WidgetList-3)],return)</onclick>
 			</item>
 			<item>
 				<label>$INFO[Skin.String(1000-WidgetLabel-4)]</label>
@@ -1940,7 +1940,7 @@
 				<property name="ArtLogo1">$INFO[Container(1004).ListItemPosition(0).Art(clearlogo)]</property>
 				<property name="ArtLogo2">$INFO[Container(1004).ListItemPosition(1).Art(clearlogo)]</property>
 				<property name="ArtLogo3">$INFO[Container(1004).ListItemPosition(2).Art(clearlogo)]</property>
-				<onclick>$INFO[Skin.String(1000-WidgetAction-4)]</onclick>
+				<onclick>ActivateWindow($INFO[Skin.String(1000-WidgetAction-4)],$INFO[Skin.String(1000-WidgetList-4)],return)</onclick>
 			</item>
 			<item>
 				<label>$INFO[Skin.String(1000-WidgetLabel-5)]</label>
@@ -1985,7 +1985,7 @@
 				<property name="ArtLogo1">$INFO[Container(1005).ListItemPosition(0).Art(clearlogo)]</property>
 				<property name="ArtLogo2">$INFO[Container(1005).ListItemPosition(1).Art(clearlogo)]</property>
 				<property name="ArtLogo3">$INFO[Container(1005).ListItemPosition(2).Art(clearlogo)]</property>
-				<onclick>$INFO[Skin.String(1000-WidgetAction-5)]</onclick>
+				<onclick>ActivateWindow($INFO[Skin.String(1000-WidgetAction-5)],$INFO[Skin.String(1000-WidgetList-5)],return)</onclick>
 			</item>
 			<item>
 				<label>$INFO[Skin.String(1000-WidgetLabel-6)]</label>
@@ -2030,7 +2030,7 @@
 				<property name="ArtLogo1">$INFO[Container(1006).ListItemPosition(0).Art(clearlogo)]</property>
 				<property name="ArtLogo2">$INFO[Container(1006).ListItemPosition(1).Art(clearlogo)]</property>
 				<property name="ArtLogo3">$INFO[Container(1006).ListItemPosition(2).Art(clearlogo)]</property>
-				<onclick>$INFO[Skin.String(1000-WidgetAction-6)]</onclick>
+				<onclick>ActivateWindow($INFO[Skin.String(1000-WidgetAction-6)],$INFO[Skin.String(1000-WidgetList-6)],return)</onclick>
 			</item>
 			<item>
 				<label>$INFO[Skin.String(1000-WidgetLabel-7)]</label>
@@ -2075,7 +2075,7 @@
 				<property name="ArtLogo1">$INFO[Container(1007).ListItemPosition(0).Art(clearlogo)]</property>
 				<property name="ArtLogo2">$INFO[Container(1007).ListItemPosition(1).Art(clearlogo)]</property>
 				<property name="ArtLogo3">$INFO[Container(1007).ListItemPosition(2).Art(clearlogo)]</property>
-				<onclick>$INFO[Skin.String(1000-WidgetAction-7)]</onclick>
+				<onclick>ActivateWindow($INFO[Skin.String(1000-WidgetAction-7)],$INFO[Skin.String(1000-WidgetList-7)],return)</onclick>
 			</item>
 			<item>
 				<label>$INFO[Skin.String(1000-WidgetLabel-8)]</label>
@@ -2120,7 +2120,7 @@
 				<property name="ArtLogo1">$INFO[Container(1008).ListItemPosition(0).Art(clearlogo)]</property>
 				<property name="ArtLogo2">$INFO[Container(1008).ListItemPosition(1).Art(clearlogo)]</property>
 				<property name="ArtLogo3">$INFO[Container(1008).ListItemPosition(2).Art(clearlogo)]</property>
-				<onclick>$INFO[Skin.String(1000-WidgetAction-8)]</onclick>
+				<onclick>ActivateWindow($INFO[Skin.String(1000-WidgetAction-8)],$INFO[Skin.String(1000-WidgetList-8)],return)</onclick>
 			</item>
 		</content>
 	</include>
@@ -2170,7 +2170,7 @@
 				<property name="ArtLogo1">$INFO[Container(2001).ListItemPosition(0).Art(clearlogo)]</property>
 				<property name="ArtLogo2">$INFO[Container(2001).ListItemPosition(1).Art(clearlogo)]</property>
 				<property name="ArtLogo3">$INFO[Container(2001).ListItemPosition(2).Art(clearlogo)]</property>
-				<onclick>$INFO[Skin.String(2000-WidgetAction-1)]</onclick>
+				<onclick>ActivateWindow($INFO[Skin.String(2000-WidgetAction-1)],$INFO[Skin.String(2000-WidgetList-1)],return)</onclick>
 			</item>
 			<item>
 				<label>$INFO[Skin.String(2000-WidgetLabel-2)]</label>
@@ -2215,7 +2215,7 @@
 				<property name="ArtLogo1">$INFO[Container(2002).ListItemPosition(0).Art(clearlogo)]</property>
 				<property name="ArtLogo2">$INFO[Container(2002).ListItemPosition(1).Art(clearlogo)]</property>
 				<property name="ArtLogo3">$INFO[Container(2002).ListItemPosition(2).Art(clearlogo)]</property>
-				<onclick>$INFO[Skin.String(2000-WidgetAction-2)]</onclick>
+				<onclick>ActivateWindow($INFO[Skin.String(2000-WidgetAction-2)],$INFO[Skin.String(2000-WidgetList-2)],return)</onclick>
 			</item>
 			<item>
 				<label>$INFO[Skin.String(2000-WidgetLabel-3)]</label>
@@ -2260,7 +2260,7 @@
 				<property name="ArtLogo1">$INFO[Container(2003).ListItemPosition(0).Art(clearlogo)]</property>
 				<property name="ArtLogo2">$INFO[Container(2003).ListItemPosition(1).Art(clearlogo)]</property>
 				<property name="ArtLogo3">$INFO[Container(2003).ListItemPosition(2).Art(clearlogo)]</property>
-				<onclick>$INFO[Skin.String(2000-WidgetAction-3)]</onclick>
+				<onclick>ActivateWindow($INFO[Skin.String(2000-WidgetAction-3)],$INFO[Skin.String(2000-WidgetList-3)],return)</onclick>
 			</item>
 			<item>
 				<label>$INFO[Skin.String(2000-WidgetLabel-4)]</label>
@@ -2305,7 +2305,7 @@
 				<property name="ArtLogo1">$INFO[Container(2004).ListItemPosition(0).Art(clearlogo)]</property>
 				<property name="ArtLogo2">$INFO[Container(2004).ListItemPosition(1).Art(clearlogo)]</property>
 				<property name="ArtLogo3">$INFO[Container(2004).ListItemPosition(2).Art(clearlogo)]</property>
-				<onclick>$INFO[Skin.String(2000-WidgetAction-4)]</onclick>
+				<onclick>ActivateWindow($INFO[Skin.String(2000-WidgetAction-4)],$INFO[Skin.String(2000-WidgetList-4)],return)</onclick>
 			</item>
 			<item>
 				<label>$INFO[Skin.String(2000-WidgetLabel-5)]</label>
@@ -2350,7 +2350,7 @@
 				<property name="ArtLogo1">$INFO[Container(2005).ListItemPosition(0).Art(clearlogo)]</property>
 				<property name="ArtLogo2">$INFO[Container(2005).ListItemPosition(1).Art(clearlogo)]</property>
 				<property name="ArtLogo3">$INFO[Container(2005).ListItemPosition(2).Art(clearlogo)]</property>
-				<onclick>$INFO[Skin.String(2000-WidgetAction-5)]</onclick>
+				<onclick>ActivateWindow($INFO[Skin.String(2000-WidgetAction-5)],$INFO[Skin.String(2000-WidgetList-5)],return)</onclick>
 			</item>
 			<item>
 				<label>$INFO[Skin.String(2000-WidgetLabel-6)]</label>
@@ -2395,7 +2395,7 @@
 				<property name="ArtLogo1">$INFO[Container(2006).ListItemPosition(0).Art(clearlogo)]</property>
 				<property name="ArtLogo2">$INFO[Container(2006).ListItemPosition(1).Art(clearlogo)]</property>
 				<property name="ArtLogo3">$INFO[Container(2006).ListItemPosition(2).Art(clearlogo)]</property>
-				<onclick>$INFO[Skin.String(2000-WidgetAction-6)]</onclick>
+				<onclick>ActivateWindow($INFO[Skin.String(2000-WidgetAction-6)],$INFO[Skin.String(2000-WidgetList-6)],return)</onclick>
 			</item>
 			<item>
 				<label>$INFO[Skin.String(2000-WidgetLabel-7)]</label>
@@ -2440,7 +2440,7 @@
 				<property name="ArtLogo1">$INFO[Container(2007).ListItemPosition(0).Art(clearlogo)]</property>
 				<property name="ArtLogo2">$INFO[Container(2007).ListItemPosition(1).Art(clearlogo)]</property>
 				<property name="ArtLogo3">$INFO[Container(2007).ListItemPosition(2).Art(clearlogo)]</property>
-				<onclick>$INFO[Skin.String(2000-WidgetAction-7)]</onclick>
+				<onclick>ActivateWindow($INFO[Skin.String(2000-WidgetAction-7)],$INFO[Skin.String(2000-WidgetList-7)],return)</onclick>
 			</item>
 			<item>
 				<label>$INFO[Skin.String(2000-WidgetLabel-8)]</label>
@@ -2485,7 +2485,7 @@
 				<property name="ArtLogo1">$INFO[Container(2008).ListItemPosition(0).Art(clearlogo)]</property>
 				<property name="ArtLogo2">$INFO[Container(2008).ListItemPosition(1).Art(clearlogo)]</property>
 				<property name="ArtLogo3">$INFO[Container(2008).ListItemPosition(2).Art(clearlogo)]</property>
-				<onclick>$INFO[Skin.String(2000-WidgetAction-8)]</onclick>
+				<onclick>ActivateWindow($INFO[Skin.String(2000-WidgetAction-8)],$INFO[Skin.String(2000-WidgetList-8)],return)</onclick>
 			</item>
 		</content>
 	</include>
@@ -2535,7 +2535,7 @@
 				<property name="ArtLogo1">$INFO[Container(3001).ListItemPosition(0).Art(clearlogo)]</property>
 				<property name="ArtLogo2">$INFO[Container(3001).ListItemPosition(1).Art(clearlogo)]</property>
 				<property name="ArtLogo3">$INFO[Container(3001).ListItemPosition(2).Art(clearlogo)]</property>
-				<onclick>$INFO[Skin.String(3000-WidgetAction-1)]</onclick>
+				<onclick>ActivateWindow($INFO[Skin.String(3000-WidgetAction-1)],$INFO[Skin.String(3000-WidgetList-1)],return)</onclick>
 			</item>
 			<item>
 				<label>$INFO[Skin.String(3000-WidgetLabel-2)]</label>
@@ -2580,7 +2580,7 @@
 				<property name="ArtLogo1">$INFO[Container(3002).ListItemPosition(0).Art(clearlogo)]</property>
 				<property name="ArtLogo2">$INFO[Container(3002).ListItemPosition(1).Art(clearlogo)]</property>
 				<property name="ArtLogo3">$INFO[Container(3002).ListItemPosition(2).Art(clearlogo)]</property>
-				<onclick>$INFO[Skin.String(3000-WidgetAction-2)]</onclick>
+				<onclick>ActivateWindow($INFO[Skin.String(3000-WidgetAction-2)],$INFO[Skin.String(3000-WidgetList-2)],return)</onclick>
 			</item>
 			<item>
 				<label>$INFO[Skin.String(3000-WidgetLabel-3)]</label>
@@ -2625,7 +2625,7 @@
 				<property name="ArtLogo1">$INFO[Container(3003).ListItemPosition(0).Art(clearlogo)]</property>
 				<property name="ArtLogo2">$INFO[Container(3003).ListItemPosition(1).Art(clearlogo)]</property>
 				<property name="ArtLogo3">$INFO[Container(3003).ListItemPosition(2).Art(clearlogo)]</property>
-				<onclick>$INFO[Skin.String(3000-WidgetAction-3)]</onclick>
+				<onclick>ActivateWindow($INFO[Skin.String(3000-WidgetAction-3)],$INFO[Skin.String(3000-WidgetList-3)],return)</onclick>
 			</item>
 			<item>
 				<label>$INFO[Skin.String(3000-WidgetLabel-4)]</label>
@@ -2670,7 +2670,7 @@
 				<property name="ArtLogo1">$INFO[Container(3004).ListItemPosition(0).Art(clearlogo)]</property>
 				<property name="ArtLogo2">$INFO[Container(3004).ListItemPosition(1).Art(clearlogo)]</property>
 				<property name="ArtLogo3">$INFO[Container(3004).ListItemPosition(2).Art(clearlogo)]</property>
-				<onclick>$INFO[Skin.String(3000-WidgetAction-4)]</onclick>
+				<onclick>ActivateWindow($INFO[Skin.String(3000-WidgetAction-4)],$INFO[Skin.String(3000-WidgetList-4)],return)</onclick>
 			</item>
 			<item>
 				<label>$INFO[Skin.String(3000-WidgetLabel-5)]</label>
@@ -2715,7 +2715,7 @@
 				<property name="ArtLogo1">$INFO[Container(3005).ListItemPosition(0).Art(clearlogo)]</property>
 				<property name="ArtLogo2">$INFO[Container(3005).ListItemPosition(1).Art(clearlogo)]</property>
 				<property name="ArtLogo3">$INFO[Container(3005).ListItemPosition(2).Art(clearlogo)]</property>
-				<onclick>$INFO[Skin.String(3000-WidgetAction-5)]</onclick>
+				<onclick>ActivateWindow($INFO[Skin.String(3000-WidgetAction-5)],$INFO[Skin.String(3000-WidgetList-5)],return)</onclick>
 			</item>
 			<item>
 				<label>$INFO[Skin.String(3000-WidgetLabel-6)]</label>
@@ -2760,7 +2760,7 @@
 				<property name="ArtLogo1">$INFO[Container(3006).ListItemPosition(0).Art(clearlogo)]</property>
 				<property name="ArtLogo2">$INFO[Container(3006).ListItemPosition(1).Art(clearlogo)]</property>
 				<property name="ArtLogo3">$INFO[Container(3006).ListItemPosition(2).Art(clearlogo)]</property>
-				<onclick>$INFO[Skin.String(3000-WidgetAction-6)]</onclick>
+				<onclick>ActivateWindow($INFO[Skin.String(3000-WidgetAction-6)],$INFO[Skin.String(3000-WidgetList-6)],return)</onclick>
 			</item>
 			<item>
 				<label>$INFO[Skin.String(3000-WidgetLabel-7)]</label>
@@ -2805,7 +2805,7 @@
 				<property name="ArtLogo1">$INFO[Container(3007).ListItemPosition(0).Art(clearlogo)]</property>
 				<property name="ArtLogo2">$INFO[Container(3007).ListItemPosition(1).Art(clearlogo)]</property>
 				<property name="ArtLogo3">$INFO[Container(3007).ListItemPosition(2).Art(clearlogo)]</property>
-				<onclick>$INFO[Skin.String(3000-WidgetAction-7)]</onclick>
+				<onclick>ActivateWindow($INFO[Skin.String(3000-WidgetAction-7)],$INFO[Skin.String(3000-WidgetList-7)],return)</onclick>
 			</item>
 			<item>
 				<label>$INFO[Skin.String(3000-WidgetLabel-8)]</label>
@@ -2850,7 +2850,7 @@
 				<property name="ArtLogo1">$INFO[Container(3008).ListItemPosition(0).Art(clearlogo)]</property>
 				<property name="ArtLogo2">$INFO[Container(3008).ListItemPosition(1).Art(clearlogo)]</property>
 				<property name="ArtLogo3">$INFO[Container(3008).ListItemPosition(2).Art(clearlogo)]</property>
-				<onclick>$INFO[Skin.String(3000-WidgetAction-8)]</onclick>
+				<onclick>ActivateWindow($INFO[Skin.String(3000-WidgetAction-8)],$INFO[Skin.String(3000-WidgetList-8)],return)</onclick>
 			</item>
 		</content>
 	</include>
@@ -2900,7 +2900,7 @@
 				<property name="ArtLogo1">$INFO[Container(4001).ListItemPosition(0).Art(clearlogo)]</property>
 				<property name="ArtLogo2">$INFO[Container(4001).ListItemPosition(1).Art(clearlogo)]</property>
 				<property name="ArtLogo3">$INFO[Container(4001).ListItemPosition(2).Art(clearlogo)]</property>
-				<onclick>$INFO[Skin.String(4000-WidgetAction-1)]</onclick>
+				<onclick>ActivateWindow($INFO[Skin.String(4000-WidgetAction-1)],$INFO[Skin.String(4000-WidgetList-1)],return)</onclick>
 			</item>
 			<item>
 				<label>$INFO[Skin.String(4000-WidgetLabel-2)]</label>
@@ -2945,7 +2945,7 @@
 				<property name="ArtLogo1">$INFO[Container(4002).ListItemPosition(0).Art(clearlogo)]</property>
 				<property name="ArtLogo2">$INFO[Container(4002).ListItemPosition(1).Art(clearlogo)]</property>
 				<property name="ArtLogo3">$INFO[Container(4002).ListItemPosition(2).Art(clearlogo)]</property>
-				<onclick>$INFO[Skin.String(4000-WidgetAction-2)]</onclick>
+				<onclick>ActivateWindow($INFO[Skin.String(4000-WidgetAction-2)],$INFO[Skin.String(4000-WidgetList-2)],return)</onclick>
 			</item>
 			<item>
 				<label>$INFO[Skin.String(4000-WidgetLabel-3)]</label>
@@ -2990,7 +2990,7 @@
 				<property name="ArtLogo1">$INFO[Container(4003).ListItemPosition(0).Art(clearlogo)]</property>
 				<property name="ArtLogo2">$INFO[Container(4003).ListItemPosition(1).Art(clearlogo)]</property>
 				<property name="ArtLogo3">$INFO[Container(4003).ListItemPosition(2).Art(clearlogo)]</property>
-				<onclick>$INFO[Skin.String(4000-WidgetAction-3)]</onclick>
+				<onclick>ActivateWindow($INFO[Skin.String(4000-WidgetAction-3)],$INFO[Skin.String(4000-WidgetList-3)],return)</onclick>
 			</item>
 			<item>
 				<label>$INFO[Skin.String(4000-WidgetLabel-4)]</label>
@@ -3035,7 +3035,7 @@
 				<property name="ArtLogo1">$INFO[Container(4004).ListItemPosition(0).Art(clearlogo)]</property>
 				<property name="ArtLogo2">$INFO[Container(4004).ListItemPosition(1).Art(clearlogo)]</property>
 				<property name="ArtLogo3">$INFO[Container(4004).ListItemPosition(2).Art(clearlogo)]</property>
-				<onclick>$INFO[Skin.String(4000-WidgetAction-4)]</onclick>
+				<onclick>ActivateWindow($INFO[Skin.String(4000-WidgetAction-4)],$INFO[Skin.String(4000-WidgetList-4)],return)</onclick>
 			</item>
 			<item>
 				<label>$INFO[Skin.String(4000-WidgetLabel-5)]</label>
@@ -3080,7 +3080,7 @@
 				<property name="ArtLogo1">$INFO[Container(4005).ListItemPosition(0).Art(clearlogo)]</property>
 				<property name="ArtLogo2">$INFO[Container(4005).ListItemPosition(1).Art(clearlogo)]</property>
 				<property name="ArtLogo3">$INFO[Container(4005).ListItemPosition(2).Art(clearlogo)]</property>
-				<onclick>$INFO[Skin.String(4000-WidgetAction-5)]</onclick>
+				<onclick>ActivateWindow($INFO[Skin.String(4000-WidgetAction-5)],$INFO[Skin.String(4000-WidgetList-5)],return)</onclick>
 			</item>
 			<item>
 				<label>$INFO[Skin.String(4000-WidgetLabel-6)]</label>
@@ -3125,7 +3125,7 @@
 				<property name="ArtLogo1">$INFO[Container(4006).ListItemPosition(0).Art(clearlogo)]</property>
 				<property name="ArtLogo2">$INFO[Container(4006).ListItemPosition(1).Art(clearlogo)]</property>
 				<property name="ArtLogo3">$INFO[Container(4006).ListItemPosition(2).Art(clearlogo)]</property>
-				<onclick>$INFO[Skin.String(4000-WidgetAction-6)]</onclick>
+				<onclick>ActivateWindow($INFO[Skin.String(4000-WidgetAction-6)],$INFO[Skin.String(4000-WidgetList-6)],return)</onclick>
 			</item>
 			<item>
 				<label>$INFO[Skin.String(4000-WidgetLabel-7)]</label>
@@ -3170,7 +3170,7 @@
 				<property name="ArtLogo1">$INFO[Container(4007).ListItemPosition(0).Art(clearlogo)]</property>
 				<property name="ArtLogo2">$INFO[Container(4007).ListItemPosition(1).Art(clearlogo)]</property>
 				<property name="ArtLogo3">$INFO[Container(4007).ListItemPosition(2).Art(clearlogo)]</property>
-				<onclick>$INFO[Skin.String(4000-WidgetAction-7)]</onclick>
+				<onclick>ActivateWindow($INFO[Skin.String(4000-WidgetAction-7)],$INFO[Skin.String(4000-WidgetList-7)],return)</onclick>
 			</item>
 			<item>
 				<label>$INFO[Skin.String(4000-WidgetLabel-8)]</label>
@@ -3215,7 +3215,7 @@
 				<property name="ArtLogo1">$INFO[Container(4008).ListItemPosition(0).Art(clearlogo)]</property>
 				<property name="ArtLogo2">$INFO[Container(4008).ListItemPosition(1).Art(clearlogo)]</property>
 				<property name="ArtLogo3">$INFO[Container(4008).ListItemPosition(2).Art(clearlogo)]</property>
-				<onclick>$INFO[Skin.String(4000-WidgetAction-8)]</onclick>
+				<onclick>ActivateWindow($INFO[Skin.String(4000-WidgetAction-8)],$INFO[Skin.String(4000-WidgetList-8)],return)</onclick>
 			</item>
 		</content>
 	</include>
@@ -3265,7 +3265,7 @@
 				<property name="ArtLogo1">$INFO[Container(5001).ListItemPosition(0).Art(clearlogo)]</property>
 				<property name="ArtLogo2">$INFO[Container(5001).ListItemPosition(1).Art(clearlogo)]</property>
 				<property name="ArtLogo3">$INFO[Container(5001).ListItemPosition(2).Art(clearlogo)]</property>
-				<onclick>$INFO[Skin.String(5000-WidgetAction-1)]</onclick>
+				<onclick>ActivateWindow($INFO[Skin.String(5000-WidgetAction-1)],$INFO[Skin.String(5000-WidgetList-1)],return)</onclick>
 			</item>
 			<item>
 				<label>$INFO[Skin.String(5000-WidgetLabel-2)]</label>
@@ -3310,7 +3310,7 @@
 				<property name="ArtLogo1">$INFO[Container(5002).ListItemPosition(0).Art(clearlogo)]</property>
 				<property name="ArtLogo2">$INFO[Container(5002).ListItemPosition(1).Art(clearlogo)]</property>
 				<property name="ArtLogo3">$INFO[Container(5002).ListItemPosition(2).Art(clearlogo)]</property>
-				<onclick>$INFO[Skin.String(5000-WidgetAction-2)]</onclick>
+				<onclick>ActivateWindow($INFO[Skin.String(5000-WidgetAction-2)],$INFO[Skin.String(5000-WidgetList-2)],return)</onclick>
 			</item>
 			<item>
 				<label>$INFO[Skin.String(5000-WidgetLabel-3)]</label>
@@ -3355,7 +3355,7 @@
 				<property name="ArtLogo1">$INFO[Container(5003).ListItemPosition(0).Art(clearlogo)]</property>
 				<property name="ArtLogo2">$INFO[Container(5003).ListItemPosition(1).Art(clearlogo)]</property>
 				<property name="ArtLogo3">$INFO[Container(5003).ListItemPosition(2).Art(clearlogo)]</property>
-				<onclick>$INFO[Skin.String(5000-WidgetAction-3)]</onclick>
+				<onclick>ActivateWindow($INFO[Skin.String(5000-WidgetAction-3)],$INFO[Skin.String(5000-WidgetList-3)],return)</onclick>
 			</item>
 			<item>
 				<label>$INFO[Skin.String(5000-WidgetLabel-4)]</label>
@@ -3400,7 +3400,7 @@
 				<property name="ArtLogo1">$INFO[Container(5004).ListItemPosition(0).Art(clearlogo)]</property>
 				<property name="ArtLogo2">$INFO[Container(5004).ListItemPosition(1).Art(clearlogo)]</property>
 				<property name="ArtLogo3">$INFO[Container(5004).ListItemPosition(2).Art(clearlogo)]</property>
-				<onclick>$INFO[Skin.String(5000-WidgetAction-4)]</onclick>
+				<onclick>ActivateWindow($INFO[Skin.String(5000-WidgetAction-4)],$INFO[Skin.String(5000-WidgetList-4)],return)</onclick>
 			</item>
 			<item>
 				<label>$INFO[Skin.String(5000-WidgetLabel-5)]</label>
@@ -3445,7 +3445,7 @@
 				<property name="ArtLogo1">$INFO[Container(5005).ListItemPosition(0).Art(clearlogo)]</property>
 				<property name="ArtLogo2">$INFO[Container(5005).ListItemPosition(1).Art(clearlogo)]</property>
 				<property name="ArtLogo3">$INFO[Container(5005).ListItemPosition(2).Art(clearlogo)]</property>
-				<onclick>$INFO[Skin.String(5000-WidgetAction-5)]</onclick>
+				<onclick>ActivateWindow($INFO[Skin.String(5000-WidgetAction-5)],$INFO[Skin.String(5000-WidgetList-5)],return)</onclick>
 			</item>
 			<item>
 				<label>$INFO[Skin.String(5000-WidgetLabel-6)]</label>
@@ -3490,7 +3490,7 @@
 				<property name="ArtLogo1">$INFO[Container(5006).ListItemPosition(0).Art(clearlogo)]</property>
 				<property name="ArtLogo2">$INFO[Container(5006).ListItemPosition(1).Art(clearlogo)]</property>
 				<property name="ArtLogo3">$INFO[Container(5006).ListItemPosition(2).Art(clearlogo)]</property>
-				<onclick>$INFO[Skin.String(5000-WidgetAction-6)]</onclick>
+				<onclick>ActivateWindow($INFO[Skin.String(5000-WidgetAction-6)],$INFO[Skin.String(5000-WidgetList-6)],return)</onclick>
 			</item>
 			<item>
 				<label>$INFO[Skin.String(5000-WidgetLabel-7)]</label>
@@ -3535,7 +3535,7 @@
 				<property name="ArtLogo1">$INFO[Container(5007).ListItemPosition(0).Art(clearlogo)]</property>
 				<property name="ArtLogo2">$INFO[Container(5007).ListItemPosition(1).Art(clearlogo)]</property>
 				<property name="ArtLogo3">$INFO[Container(5007).ListItemPosition(2).Art(clearlogo)]</property>
-				<onclick>$INFO[Skin.String(5000-WidgetAction-7)]</onclick>
+				<onclick>ActivateWindow($INFO[Skin.String(5000-WidgetAction-7)],$INFO[Skin.String(5000-WidgetList-7)],return)</onclick>
 			</item>
 			<item>
 				<label>$INFO[Skin.String(5000-WidgetLabel-8)]</label>
@@ -3580,7 +3580,7 @@
 				<property name="ArtLogo1">$INFO[Container(5008).ListItemPosition(0).Art(clearlogo)]</property>
 				<property name="ArtLogo2">$INFO[Container(5008).ListItemPosition(1).Art(clearlogo)]</property>
 				<property name="ArtLogo3">$INFO[Container(5008).ListItemPosition(2).Art(clearlogo)]</property>
-				<onclick>$INFO[Skin.String(5000-WidgetAction-8)]</onclick>
+				<onclick>ActivateWindow($INFO[Skin.String(5000-WidgetAction-8)],$INFO[Skin.String(5000-WidgetList-8)],return)</onclick>
 			</item>
 		</content>
 	</include>
@@ -3630,7 +3630,7 @@
 				<property name="ArtLogo1">$INFO[Container(6001).ListItemPosition(0).Art(clearlogo)]</property>
 				<property name="ArtLogo2">$INFO[Container(6001).ListItemPosition(1).Art(clearlogo)]</property>
 				<property name="ArtLogo3">$INFO[Container(6001).ListItemPosition(2).Art(clearlogo)]</property>
-				<onclick>$INFO[Skin.String(6000-WidgetAction-1)]</onclick>
+				<onclick>ActivateWindow($INFO[Skin.String(6000-WidgetAction-1)],$INFO[Skin.String(6000-WidgetList-1)],return)</onclick>
 			</item>
 			<item>
 				<label>$INFO[Skin.String(6000-WidgetLabel-2)]</label>
@@ -3675,7 +3675,7 @@
 				<property name="ArtLogo1">$INFO[Container(6002).ListItemPosition(0).Art(clearlogo)]</property>
 				<property name="ArtLogo2">$INFO[Container(6002).ListItemPosition(1).Art(clearlogo)]</property>
 				<property name="ArtLogo3">$INFO[Container(6002).ListItemPosition(2).Art(clearlogo)]</property>
-				<onclick>$INFO[Skin.String(6000-WidgetAction-2)]</onclick>
+				<onclick>ActivateWindow($INFO[Skin.String(6000-WidgetAction-2)],$INFO[Skin.String(6000-WidgetList-2)],return)</onclick>
 			</item>
 			<item>
 				<label>$INFO[Skin.String(6000-WidgetLabel-3)]</label>
@@ -3720,7 +3720,7 @@
 				<property name="ArtLogo1">$INFO[Container(6003).ListItemPosition(0).Art(clearlogo)]</property>
 				<property name="ArtLogo2">$INFO[Container(6003).ListItemPosition(1).Art(clearlogo)]</property>
 				<property name="ArtLogo3">$INFO[Container(6003).ListItemPosition(2).Art(clearlogo)]</property>
-				<onclick>$INFO[Skin.String(6000-WidgetAction-3)]</onclick>
+				<onclick>ActivateWindow($INFO[Skin.String(6000-WidgetAction-3)],$INFO[Skin.String(6000-WidgetList-3)],return)</onclick>
 			</item>
 			<item>
 				<label>$INFO[Skin.String(6000-WidgetLabel-4)]</label>
@@ -3765,7 +3765,7 @@
 				<property name="ArtLogo1">$INFO[Container(6004).ListItemPosition(0).Art(clearlogo)]</property>
 				<property name="ArtLogo2">$INFO[Container(6004).ListItemPosition(1).Art(clearlogo)]</property>
 				<property name="ArtLogo3">$INFO[Container(6004).ListItemPosition(2).Art(clearlogo)]</property>
-				<onclick>$INFO[Skin.String(6000-WidgetAction-4)]</onclick>
+				<onclick>ActivateWindow($INFO[Skin.String(6000-WidgetAction-4)],$INFO[Skin.String(6000-WidgetList-4)],return)</onclick>
 			</item>
 			<item>
 				<label>$INFO[Skin.String(6000-WidgetLabel-5)]</label>
@@ -3810,7 +3810,7 @@
 				<property name="ArtLogo1">$INFO[Container(6005).ListItemPosition(0).Art(clearlogo)]</property>
 				<property name="ArtLogo2">$INFO[Container(6005).ListItemPosition(1).Art(clearlogo)]</property>
 				<property name="ArtLogo3">$INFO[Container(6005).ListItemPosition(2).Art(clearlogo)]</property>
-				<onclick>$INFO[Skin.String(6000-WidgetAction-5)]</onclick>
+				<onclick>ActivateWindow($INFO[Skin.String(6000-WidgetAction-5)],$INFO[Skin.String(6000-WidgetList-5)],return)</onclick>
 			</item>
 			<item>
 				<label>$INFO[Skin.String(6000-WidgetLabel-6)]</label>
@@ -3855,7 +3855,7 @@
 				<property name="ArtLogo1">$INFO[Container(6006).ListItemPosition(0).Art(clearlogo)]</property>
 				<property name="ArtLogo2">$INFO[Container(6006).ListItemPosition(1).Art(clearlogo)]</property>
 				<property name="ArtLogo3">$INFO[Container(6006).ListItemPosition(2).Art(clearlogo)]</property>
-				<onclick>$INFO[Skin.String(6000-WidgetAction-6)]</onclick>
+				<onclick>ActivateWindow($INFO[Skin.String(6000-WidgetAction-6)],$INFO[Skin.String(6000-WidgetList-6)],return)</onclick>
 			</item>
 			<item>
 				<label>$INFO[Skin.String(6000-WidgetLabel-7)]</label>
@@ -3900,7 +3900,7 @@
 				<property name="ArtLogo1">$INFO[Container(6007).ListItemPosition(0).Art(clearlogo)]</property>
 				<property name="ArtLogo2">$INFO[Container(6007).ListItemPosition(1).Art(clearlogo)]</property>
 				<property name="ArtLogo3">$INFO[Container(6007).ListItemPosition(2).Art(clearlogo)]</property>
-				<onclick>$INFO[Skin.String(6000-WidgetAction-7)]</onclick>
+				<onclick>ActivateWindow($INFO[Skin.String(6000-WidgetAction-7)],$INFO[Skin.String(6000-WidgetList-7)],return)</onclick>
 			</item>
 			<item>
 				<label>$INFO[Skin.String(6000-WidgetLabel-8)]</label>
@@ -3945,7 +3945,7 @@
 				<property name="ArtLogo1">$INFO[Container(6008).ListItemPosition(0).Art(clearlogo)]</property>
 				<property name="ArtLogo2">$INFO[Container(6008).ListItemPosition(1).Art(clearlogo)]</property>
 				<property name="ArtLogo3">$INFO[Container(6008).ListItemPosition(2).Art(clearlogo)]</property>
-				<onclick>$INFO[Skin.String(6000-WidgetAction-8)]</onclick>
+				<onclick>ActivateWindow($INFO[Skin.String(6000-WidgetAction-8)],$INFO[Skin.String(6000-WidgetList-8)],return)</onclick>
 			</item>
 		</content>
 	</include>
@@ -3995,7 +3995,7 @@
 				<property name="ArtLogo1">$INFO[Container(7001).ListItemPosition(0).Art(clearlogo)]</property>
 				<property name="ArtLogo2">$INFO[Container(7001).ListItemPosition(1).Art(clearlogo)]</property>
 				<property name="ArtLogo3">$INFO[Container(7001).ListItemPosition(2).Art(clearlogo)]</property>
-				<onclick>$INFO[Skin.String(7000-WidgetAction-1)]</onclick>
+				<onclick>ActivateWindow($INFO[Skin.String(7000-WidgetAction-1)],$INFO[Skin.String(7000-WidgetList-1)],return)</onclick>
 			</item>
 			<item>
 				<label>$INFO[Skin.String(7000-WidgetLabel-2)]</label>
@@ -4040,7 +4040,7 @@
 				<property name="ArtLogo1">$INFO[Container(7002).ListItemPosition(0).Art(clearlogo)]</property>
 				<property name="ArtLogo2">$INFO[Container(7002).ListItemPosition(1).Art(clearlogo)]</property>
 				<property name="ArtLogo3">$INFO[Container(7002).ListItemPosition(2).Art(clearlogo)]</property>
-				<onclick>$INFO[Skin.String(7000-WidgetAction-2)]</onclick>
+				<onclick>ActivateWindow($INFO[Skin.String(7000-WidgetAction-2)],$INFO[Skin.String(7000-WidgetList-2)],return)</onclick>
 			</item>
 			<item>
 				<label>$INFO[Skin.String(7000-WidgetLabel-3)]</label>
@@ -4085,7 +4085,7 @@
 				<property name="ArtLogo1">$INFO[Container(7003).ListItemPosition(0).Art(clearlogo)]</property>
 				<property name="ArtLogo2">$INFO[Container(7003).ListItemPosition(1).Art(clearlogo)]</property>
 				<property name="ArtLogo3">$INFO[Container(7003).ListItemPosition(2).Art(clearlogo)]</property>
-				<onclick>$INFO[Skin.String(7000-WidgetAction-3)]</onclick>
+				<onclick>ActivateWindow($INFO[Skin.String(7000-WidgetAction-3)],$INFO[Skin.String(7000-WidgetList-3)],return)</onclick>
 			</item>
 			<item>
 				<label>$INFO[Skin.String(7000-WidgetLabel-4)]</label>
@@ -4130,7 +4130,7 @@
 				<property name="ArtLogo1">$INFO[Container(7004).ListItemPosition(0).Art(clearlogo)]</property>
 				<property name="ArtLogo2">$INFO[Container(7004).ListItemPosition(1).Art(clearlogo)]</property>
 				<property name="ArtLogo3">$INFO[Container(7004).ListItemPosition(2).Art(clearlogo)]</property>
-				<onclick>$INFO[Skin.String(7000-WidgetAction-4)]</onclick>
+				<onclick>ActivateWindow($INFO[Skin.String(7000-WidgetAction-4)],$INFO[Skin.String(7000-WidgetList-4)],return)</onclick>
 			</item>
 			<item>
 				<label>$INFO[Skin.String(7000-WidgetLabel-5)]</label>
@@ -4175,7 +4175,7 @@
 				<property name="ArtLogo1">$INFO[Container(7005).ListItemPosition(0).Art(clearlogo)]</property>
 				<property name="ArtLogo2">$INFO[Container(7005).ListItemPosition(1).Art(clearlogo)]</property>
 				<property name="ArtLogo3">$INFO[Container(7005).ListItemPosition(2).Art(clearlogo)]</property>
-				<onclick>$INFO[Skin.String(7000-WidgetAction-5)]</onclick>
+				<onclick>ActivateWindow($INFO[Skin.String(7000-WidgetAction-5)],$INFO[Skin.String(7000-WidgetList-5)],return)</onclick>
 			</item>
 			<item>
 				<label>$INFO[Skin.String(7000-WidgetLabel-6)]</label>
@@ -4220,7 +4220,7 @@
 				<property name="ArtLogo1">$INFO[Container(7006).ListItemPosition(0).Art(clearlogo)]</property>
 				<property name="ArtLogo2">$INFO[Container(7006).ListItemPosition(1).Art(clearlogo)]</property>
 				<property name="ArtLogo3">$INFO[Container(7006).ListItemPosition(2).Art(clearlogo)]</property>
-				<onclick>$INFO[Skin.String(7000-WidgetAction-6)]</onclick>
+				<onclick>ActivateWindow($INFO[Skin.String(7000-WidgetAction-6)],$INFO[Skin.String(7000-WidgetList-6)],return)</onclick>
 			</item>
 			<item>
 				<label>$INFO[Skin.String(7000-WidgetLabel-7)]</label>
@@ -4265,7 +4265,7 @@
 				<property name="ArtLogo1">$INFO[Container(7007).ListItemPosition(0).Art(clearlogo)]</property>
 				<property name="ArtLogo2">$INFO[Container(7007).ListItemPosition(1).Art(clearlogo)]</property>
 				<property name="ArtLogo3">$INFO[Container(7007).ListItemPosition(2).Art(clearlogo)]</property>
-				<onclick>$INFO[Skin.String(7000-WidgetAction-7)]</onclick>
+				<onclick>ActivateWindow($INFO[Skin.String(7000-WidgetAction-7)],$INFO[Skin.String(7000-WidgetList-7)],return)</onclick>
 			</item>
 			<item>
 				<label>$INFO[Skin.String(7000-WidgetLabel-8)]</label>
@@ -4310,7 +4310,7 @@
 				<property name="ArtLogo1">$INFO[Container(7008).ListItemPosition(0).Art(clearlogo)]</property>
 				<property name="ArtLogo2">$INFO[Container(7008).ListItemPosition(1).Art(clearlogo)]</property>
 				<property name="ArtLogo3">$INFO[Container(7008).ListItemPosition(2).Art(clearlogo)]</property>
-				<onclick>$INFO[Skin.String(7000-WidgetAction-8)]</onclick>
+				<onclick>ActivateWindow($INFO[Skin.String(7000-WidgetAction-8)],$INFO[Skin.String(7000-WidgetList-8)],return)</onclick>
 			</item>
 		</content>
 	</include>
@@ -4360,7 +4360,7 @@
 				<property name="ArtLogo1">$INFO[Container(8001).ListItemPosition(0).Art(clearlogo)]</property>
 				<property name="ArtLogo2">$INFO[Container(8001).ListItemPosition(1).Art(clearlogo)]</property>
 				<property name="ArtLogo3">$INFO[Container(8001).ListItemPosition(2).Art(clearlogo)]</property>
-				<onclick>$INFO[Skin.String(8000-WidgetAction-1)]</onclick>
+				<onclick>ActivateWindow($INFO[Skin.String(8000-WidgetAction-1)],$INFO[Skin.String(8000-WidgetList-1)],return)</onclick>
 			</item>
 			<item>
 				<label>$INFO[Skin.String(8000-WidgetLabel-2)]</label>
@@ -4405,7 +4405,7 @@
 				<property name="ArtLogo1">$INFO[Container(8002).ListItemPosition(0).Art(clearlogo)]</property>
 				<property name="ArtLogo2">$INFO[Container(8002).ListItemPosition(1).Art(clearlogo)]</property>
 				<property name="ArtLogo3">$INFO[Container(8002).ListItemPosition(2).Art(clearlogo)]</property>
-				<onclick>$INFO[Skin.String(8000-WidgetAction-2)]</onclick>
+				<onclick>ActivateWindow($INFO[Skin.String(8000-WidgetAction-2)],$INFO[Skin.String(8000-WidgetList-2)],return)</onclick>
 			</item>
 			<item>
 				<label>$INFO[Skin.String(8000-WidgetLabel-3)]</label>
@@ -4450,7 +4450,7 @@
 				<property name="ArtLogo1">$INFO[Container(8003).ListItemPosition(0).Art(clearlogo)]</property>
 				<property name="ArtLogo2">$INFO[Container(8003).ListItemPosition(1).Art(clearlogo)]</property>
 				<property name="ArtLogo3">$INFO[Container(8003).ListItemPosition(2).Art(clearlogo)]</property>
-				<onclick>$INFO[Skin.String(8000-WidgetAction-3)]</onclick>
+				<onclick>ActivateWindow($INFO[Skin.String(8000-WidgetAction-3)],$INFO[Skin.String(8000-WidgetList-3)],return)</onclick>
 			</item>
 			<item>
 				<label>$INFO[Skin.String(8000-WidgetLabel-4)]</label>
@@ -4495,7 +4495,7 @@
 				<property name="ArtLogo1">$INFO[Container(8004).ListItemPosition(0).Art(clearlogo)]</property>
 				<property name="ArtLogo2">$INFO[Container(8004).ListItemPosition(1).Art(clearlogo)]</property>
 				<property name="ArtLogo3">$INFO[Container(8004).ListItemPosition(2).Art(clearlogo)]</property>
-				<onclick>$INFO[Skin.String(8000-WidgetAction-4)]</onclick>
+				<onclick>ActivateWindow($INFO[Skin.String(8000-WidgetAction-4)],$INFO[Skin.String(8000-WidgetList-4)],return)</onclick>
 			</item>
 			<item>
 				<label>$INFO[Skin.String(8000-WidgetLabel-5)]</label>
@@ -4540,7 +4540,7 @@
 				<property name="ArtLogo1">$INFO[Container(8005).ListItemPosition(0).Art(clearlogo)]</property>
 				<property name="ArtLogo2">$INFO[Container(8005).ListItemPosition(1).Art(clearlogo)]</property>
 				<property name="ArtLogo3">$INFO[Container(8005).ListItemPosition(2).Art(clearlogo)]</property>
-				<onclick>$INFO[Skin.String(8000-WidgetAction-5)]</onclick>
+				<onclick>ActivateWindow($INFO[Skin.String(8000-WidgetAction-5)],$INFO[Skin.String(8000-WidgetList-5)],return)</onclick>
 			</item>
 			<item>
 				<label>$INFO[Skin.String(8000-WidgetLabel-6)]</label>
@@ -4585,7 +4585,7 @@
 				<property name="ArtLogo1">$INFO[Container(8006).ListItemPosition(0).Art(clearlogo)]</property>
 				<property name="ArtLogo2">$INFO[Container(8006).ListItemPosition(1).Art(clearlogo)]</property>
 				<property name="ArtLogo3">$INFO[Container(8006).ListItemPosition(2).Art(clearlogo)]</property>
-				<onclick>$INFO[Skin.String(8000-WidgetAction-6)]</onclick>
+				<onclick>ActivateWindow($INFO[Skin.String(8000-WidgetAction-6)],$INFO[Skin.String(8000-WidgetList-6)],return)</onclick>
 			</item>
 			<item>
 				<label>$INFO[Skin.String(8000-WidgetLabel-7)]</label>
@@ -4630,7 +4630,7 @@
 				<property name="ArtLogo1">$INFO[Container(8007).ListItemPosition(0).Art(clearlogo)]</property>
 				<property name="ArtLogo2">$INFO[Container(8007).ListItemPosition(1).Art(clearlogo)]</property>
 				<property name="ArtLogo3">$INFO[Container(8007).ListItemPosition(2).Art(clearlogo)]</property>
-				<onclick>$INFO[Skin.String(8000-WidgetAction-7)]</onclick>
+				<onclick>ActivateWindow($INFO[Skin.String(8000-WidgetAction-7)],$INFO[Skin.String(8000-WidgetList-7)],return)</onclick>
 			</item>
 			<item>
 				<label>$INFO[Skin.String(8000-WidgetLabel-8)]</label>
@@ -4675,7 +4675,7 @@
 				<property name="ArtLogo1">$INFO[Container(8008).ListItemPosition(0).Art(clearlogo)]</property>
 				<property name="ArtLogo2">$INFO[Container(8008).ListItemPosition(1).Art(clearlogo)]</property>
 				<property name="ArtLogo3">$INFO[Container(8008).ListItemPosition(2).Art(clearlogo)]</property>
-				<onclick>$INFO[Skin.String(8000-WidgetAction-8)]</onclick>
+				<onclick>ActivateWindow($INFO[Skin.String(8000-WidgetAction-8)],$INFO[Skin.String(8000-WidgetList-8)],return)</onclick>
 			</item>
 		</content>
 	</include>
@@ -4736,12 +4736,12 @@
 	</include>
 	<!-- Home widgets defaults -->
 	<include name="1000-WidgetDefaults">
-		<onclick>Skin.SetString(1000-WidgetAction-1,ActivateWindow(Videos,special://skin/extras/video/InProgressTVShows.xsp,return))</onclick>
-		<onclick>Skin.SetString(1000-WidgetAction-2,ActivateWindow(Videos,special://skin/extras/video/RecentlyAddedMovies.xsp,return))</onclick>
-		<onclick>Skin.SetString(1000-WidgetAction-3,ActivateWindow(Videos,special://skin/extras/video/RecentlyUpdatedTVShows.xsp,return))</onclick>
-		<onclick>Skin.SetString(1000-WidgetAction-4,ActivateWindow(Videos,special://skin/extras/video/InProgressMovies.xsp,return))</onclick>
-		<onclick>Skin.SetString(1000-WidgetAction-5,ActivateWindow(Music,musicdb://recentlyplayedalbums/,return))</onclick>
-		<onclick>Skin.SetString(1000-WidgetAction-6,ActivateWindow(Music,musicdb://recentlyaddedalbums/,return))</onclick>
+		<onclick>Skin.SetString(1000-WidgetAction-1,Videos)</onclick>
+		<onclick>Skin.SetString(1000-WidgetAction-2,Videos)</onclick>
+		<onclick>Skin.SetString(1000-WidgetAction-3,Videos)</onclick>
+		<onclick>Skin.SetString(1000-WidgetAction-4,Videos)</onclick>
+		<onclick>Skin.SetString(1000-WidgetAction-5,Music)</onclick>
+		<onclick>Skin.SetString(1000-WidgetAction-6,Music)</onclick>
 		<onclick>Skin.Reset(1000-WidgetAction-7)</onclick>
 		<onclick>Skin.Reset(1000-WidgetAction-8)</onclick>
 		<onclick>Skin.SetString(1000-WidgetList-1,special://skin/extras/video/InProgressTVShows.xsp)</onclick>
@@ -4794,12 +4794,12 @@
 		<onclick>Skin.Reset(1000-WidgetStyle-8)</onclick>
 	</include>
 	<include name="2000-WidgetDefaults">
-		<onclick>Skin.SetString(2000-WidgetAction-1,ActivateWindow(Videos,special://skin/extras/video/YourMovies.xsp,return))</onclick>
-		<onclick>Skin.SetString(2000-WidgetAction-2,ActivateWindow(Videos,special://skin/extras/video/RecentlyAddedMovies.xsp,return))</onclick>
-		<onclick>Skin.SetString(2000-WidgetAction-3,ActivateWindow(Videos,special://skin/extras/video/InProgressMovies.xsp,return))</onclick>
-		<onclick>Skin.SetString(2000-WidgetAction-4,ActivateWindow(Videos,special://skin/extras/video/KidsMovies.xsp,return))</onclick>
-		<onclick>Skin.SetString(2000-WidgetAction-5,ActivateWindow(Videos,special://skin/extras/video/TopRatedMovies.xsp,return))</onclick>
-		<onclick>Skin.SetString(2000-WidgetAction-6,ActivateWindow(Videos,&quot;library://video/movies/sets.xml/&quot;,return))</onclick>
+		<onclick>Skin.SetString(2000-WidgetAction-1,Videos)</onclick>
+		<onclick>Skin.SetString(2000-WidgetAction-2,Videos)</onclick>
+		<onclick>Skin.SetString(2000-WidgetAction-3,Videos)</onclick>
+		<onclick>Skin.SetString(2000-WidgetAction-4,Videos)</onclick>
+		<onclick>Skin.SetString(2000-WidgetAction-5,Videos)</onclick>
+		<onclick>Skin.SetString(2000-WidgetAction-6,Videos)</onclick>
 		<onclick>Skin.Reset(2000-WidgetAction-7)</onclick>
 		<onclick>Skin.Reset(2000-WidgetAction-8)</onclick>
 		<onclick>Skin.SetString(2000-WidgetLabel-1,$LOCALIZE[31168])</onclick>
@@ -4852,11 +4852,11 @@
 		<onclick>Skin.Reset(2000-WidgetType-8)</onclick>
 	</include>
 	<include name="3000-WidgetDefaults">
-		<onclick>Skin.SetString(3000-WidgetAction-1,ActivateWindow(Videos,special://skin/extras/video/YourTVShows.xsp,return))</onclick>
-		<onclick>Skin.SetString(3000-WidgetAction-2,ActivateWindow(Videos,special://skin/extras/video/RecentlyUpdatedTVShows.xsp,return))</onclick>
-		<onclick>Skin.SetString(3000-WidgetAction-3,ActivateWindow(Videos,special://skin/extras/video/InProgressTVShows.xsp,return))</onclick>
-		<onclick>Skin.SetString(3000-WidgetAction-4,ActivateWindow(Videos,special://skin/extras/video/KidsTVShows.xsp,return))</onclick>
-		<onclick>Skin.SetString(3000-WidgetAction-5,ActivateWindow(Videos,special://skin/extras/video/TopRatedTVShows.xsp,return))</onclick>
+		<onclick>Skin.SetString(3000-WidgetAction-1,Videos)</onclick>
+		<onclick>Skin.SetString(3000-WidgetAction-2,Videos)</onclick>
+		<onclick>Skin.SetString(3000-WidgetAction-3,Videos)</onclick>
+		<onclick>Skin.SetString(3000-WidgetAction-4,Videos)</onclick>
+		<onclick>Skin.SetString(3000-WidgetAction-5,Videos)</onclick>
 		<onclick>Skin.Reset(3000-WidgetAction-6)</onclick>
 		<onclick>Skin.Reset(3000-WidgetAction-7)</onclick>
 		<onclick>Skin.Reset(3000-WidgetAction-8)</onclick>
@@ -4910,7 +4910,7 @@
 		<onclick>Skin.Reset(3000-WidgetType-8)</onclick>
 	</include>
 	<include name="4000-WidgetDefaults">
-		<onclick>Skin.SetString(4000-WidgetAction-1,ActivateWindow(Videos,addons://sources/video/,return))</onclick>
+		<onclick>Skin.SetString(4000-WidgetAction-1,Videos)</onclick>
 		<onclick>Skin.Reset(4000-WidgetAction-2)</onclick>
 		<onclick>Skin.Reset(4000-WidgetAction-3)</onclick>
 		<onclick>Skin.Reset(4000-WidgetAction-4)</onclick>
@@ -4968,11 +4968,11 @@
 		<onclick>Skin.Reset(4000-WidgetType-8)</onclick>
 	</include>
 	<include name="5000-WidgetDefaults">
-		<onclick>Skin.SetString(5000-WidgetAction-1,ActivateWindow(Music,musicdb://recentlyplayedalbums/,return))</onclick>
-		<onclick>Skin.SetString(5000-WidgetAction-2,ActivateWindow(Music,musicdb://recentlyaddedalbums/,return))</onclick>
-		<onclick>Skin.SetString(5000-WidgetAction-3,ActivateWindow(Music,special://skin/extras/music/YourAlbums.xsp,return))</onclick>
-		<onclick>Skin.SetString(5000-WidgetAction-4,ActivateWindow(Music,special://skin/extras/music/YourArtists.xsp,return))</onclick>
-		<onclick>Skin.SetString(5000-WidgetAction-5,ActivateWindow(Music,musicdb://genres/,return))</onclick>
+		<onclick>Skin.SetString(5000-WidgetAction-1,Music)</onclick>
+		<onclick>Skin.SetString(5000-WidgetAction-2,Music)</onclick>
+		<onclick>Skin.SetString(5000-WidgetAction-3,Music)</onclick>
+		<onclick>Skin.SetString(5000-WidgetAction-4,Music)</onclick>
+		<onclick>Skin.SetString(5000-WidgetAction-5,Music)</onclick>
 		<onclick>Skin.Reset(5000-WidgetAction-6)</onclick>
 		<onclick>Skin.Reset(5000-WidgetAction-7)</onclick>
 		<onclick>Skin.Reset(5000-WidgetAction-8)</onclick>
@@ -5026,7 +5026,7 @@
 		<onclick>Skin.Reset(5000-WidgetType-8)</onclick>
 	</include>
 	<include name="6000-WidgetDefaults">
-		<onclick>Skin.SetString(6000-WidgetAction-1,ActivateWindow(Games,addons://sources/game/,return))</onclick>
+		<onclick>Skin.SetString(6000-WidgetAction-1,Games)</onclick>
 		<onclick>Skin.Reset(6000-WidgetAction-2)</onclick>
 		<onclick>Skin.Reset(6000-WidgetAction-3)</onclick>
 		<onclick>Skin.Reset(6000-WidgetAction-4)</onclick>
@@ -5084,7 +5084,7 @@
 		<onclick>Skin.Reset(6000-WidgetType-8)</onclick>
 	</include>
 	<include name="7000-WidgetDefaults">
-		<onclick>Skin.SetString(7000-WidgetAction-1,ActivateWindow(Programs,addons://sources/executable/,return))</onclick>
+		<onclick>Skin.SetString(7000-WidgetAction-1,Programs)</onclick>
 		<onclick>Skin.Reset(7000-WidgetAction-2)</onclick>
 		<onclick>Skin.Reset(7000-WidgetAction-3)</onclick>
 		<onclick>Skin.Reset(7000-WidgetAction-4)</onclick>
@@ -5142,7 +5142,7 @@
 		<onclick>Skin.Reset(7000-WidgetType-8)</onclick>
 	</include>
 	<include name="8000-WidgetDefaults">
-		<onclick>Skin.SetString(8000-WidgetAction-1,ActivateWindow(Pictures,addons://sources/image/,return))</onclick>
+		<onclick>Skin.SetString(8000-WidgetAction-1,Pictures)</onclick>
 		<onclick>Skin.Reset(8000-WidgetAction-2)</onclick>
 		<onclick>Skin.Reset(8000-WidgetAction-3)</onclick>
 		<onclick>Skin.Reset(8000-WidgetAction-4)</onclick>

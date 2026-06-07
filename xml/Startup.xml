@@ -12,12 +12,12 @@
 		</control>
 		<control type="button" id="100">
 			<include>HiddenControl</include>
-			<onfocus>Skin.SetString(1000-WidgetAction-1,ActivateWindow(Videos,special://skin/extras/video/InProgressTVShows.xsp,return))</onfocus>
-			<onfocus>Skin.SetString(1000-WidgetAction-2,ActivateWindow(Videos,special://skin/extras/video/RecentlyAddedMovies.xsp,return))</onfocus>
-			<onfocus>Skin.SetString(1000-WidgetAction-3,ActivateWindow(Videos,special://skin/extras/video/RecentlyUpdatedTVShows.xsp,return))</onfocus>
-			<onfocus>Skin.SetString(1000-WidgetAction-4,ActivateWindow(Videos,special://skin/extras/video/InProgressMovies.xsp,return))</onfocus>
-			<onfocus>Skin.SetString(1000-WidgetAction-5,ActivateWindow(Music,musicdb://recentlyplayedalbums/,return))</onfocus>
-			<onfocus>Skin.SetString(1000-WidgetAction-6,ActivateWindow(Music,musicdb://recentlyaddedalbums/,return))</onfocus>
+			<onfocus>Skin.SetString(1000-WidgetAction-1,Videos)</onfocus>
+			<onfocus>Skin.SetString(1000-WidgetAction-2,Videos)</onfocus>
+			<onfocus>Skin.SetString(1000-WidgetAction-3,Videos)</onfocus>
+			<onfocus>Skin.SetString(1000-WidgetAction-4,Videos)</onfocus>
+			<onfocus>Skin.SetString(1000-WidgetAction-5,Music)</onfocus>
+			<onfocus>Skin.SetString(1000-WidgetAction-6,Music)</onfocus>
 			<onfocus>Skin.Reset(1000-WidgetAction-7)</onfocus>
 			<onfocus>Skin.Reset(1000-WidgetAction-8)</onfocus>
 			<onfocus>Skin.SetString(1000-WidgetList-1,special://skin/extras/video/InProgressTVShows.xsp)</onfocus>
@@ -68,12 +68,12 @@
 			<onfocus>Skin.SetString(1000-WidgetStyle-6,$LOCALIZE[31161])</onfocus>
 			<onfocus>Skin.Reset(1000-WidgetStyle-7)</onfocus>
 			<onfocus>Skin.Reset(1000-WidgetStyle-8)</onfocus>
-			<onfocus>Skin.SetString(2000-WidgetAction-1,ActivateWindow(Videos,special://skin/extras/video/YourMovies.xsp,return))</onfocus>
-			<onfocus>Skin.SetString(2000-WidgetAction-2,ActivateWindow(Videos,special://skin/extras/video/RecentlyAddedMovies.xsp,return))</onfocus>
-			<onfocus>Skin.SetString(2000-WidgetAction-3,ActivateWindow(Videos,special://skin/extras/video/InProgressMovies.xsp,return))</onfocus>
-			<onfocus>Skin.SetString(2000-WidgetAction-4,ActivateWindow(Videos,special://skin/extras/video/KidsMovies.xsp,return))</onfocus>
-			<onfocus>Skin.SetString(2000-WidgetAction-5,ActivateWindow(Videos,special://skin/extras/video/TopRatedMovies.xsp,return))</onfocus>
-			<onfocus>Skin.SetString(2000-WidgetAction-6,ActivateWindow(Videos,"library://video/movies/sets.xml/",return))</onfocus>
+			<onfocus>Skin.SetString(2000-WidgetAction-1,Videos)</onfocus>
+			<onfocus>Skin.SetString(2000-WidgetAction-2,Videos)</onfocus>
+			<onfocus>Skin.SetString(2000-WidgetAction-3,Videos)</onfocus>
+			<onfocus>Skin.SetString(2000-WidgetAction-4,Videos)</onfocus>
+			<onfocus>Skin.SetString(2000-WidgetAction-5,Videos)</onfocus>
+			<onfocus>Skin.SetString(2000-WidgetAction-6,Videos)</onfocus>
 			<onfocus>Skin.Reset(2000-WidgetAction-7)</onfocus>
 			<onfocus>Skin.Reset(2000-WidgetAction-8)</onfocus>
 			<onfocus>Skin.SetString(2000-WidgetLabel-1,$LOCALIZE[31168])</onfocus>
@@ -124,11 +124,11 @@
 			<onfocus>Skin.SetString(2000-WidgetType-6,Videos)</onfocus>
 			<onfocus>Skin.Reset(2000-WidgetType-7)</onfocus>
 			<onfocus>Skin.Reset(2000-WidgetType-8)</onfocus>
-			<onfocus>Skin.SetString(3000-WidgetAction-1,ActivateWindow(Videos,special://skin/extras/video/YourTVShows.xsp,return))</onfocus>
-			<onfocus>Skin.SetString(3000-WidgetAction-2,ActivateWindow(Videos,special://skin/extras/video/RecentlyUpdatedTVShows.xsp,return))</onfocus>
-			<onfocus>Skin.SetString(3000-WidgetAction-3,ActivateWindow(Videos,special://skin/extras/video/InProgressTVShows.xsp,return))</onfocus>
-			<onfocus>Skin.SetString(3000-WidgetAction-4,ActivateWindow(Videos,special://skin/extras/video/KidsTVShows.xsp,return))</onfocus>
-			<onfocus>Skin.SetString(3000-WidgetAction-5,ActivateWindow(Videos,special://skin/extras/video/TopRatedTVShows.xsp,return))</onfocus>
+			<onfocus>Skin.SetString(3000-WidgetAction-1,Videos)</onfocus>
+			<onfocus>Skin.SetString(3000-WidgetAction-2,Videos)</onfocus>
+			<onfocus>Skin.SetString(3000-WidgetAction-3,Videos)</onfocus>
+			<onfocus>Skin.SetString(3000-WidgetAction-4,Videos)</onfocus>
+			<onfocus>Skin.SetString(3000-WidgetAction-5,Videos)</onfocus>
 			<onfocus>Skin.Reset(3000-WidgetAction-6)</onfocus>
 			<onfocus>Skin.Reset(3000-WidgetAction-7)</onfocus>
 			<onfocus>Skin.Reset(3000-WidgetAction-8)</onfocus>
@@ -180,7 +180,7 @@
 			<onfocus>Skin.Reset(3000-WidgetType-6)</onfocus>
 			<onfocus>Skin.Reset(3000-WidgetType-7)</onfocus>
 			<onfocus>Skin.Reset(3000-WidgetType-8)</onfocus>
-			<onfocus>Skin.SetString(4000-WidgetAction-1,ActivateWindow(Videos,addons://sources/video/,return))</onfocus>
+			<onfocus>Skin.SetString(4000-WidgetAction-1,Videos)</onfocus>
 			<onfocus>Skin.Reset(4000-WidgetAction-2)</onfocus>
 			<onfocus>Skin.Reset(4000-WidgetAction-3)</onfocus>
 			<onfocus>Skin.Reset(4000-WidgetAction-4)</onfocus>
@@ -236,11 +236,11 @@
 			<onfocus>Skin.Reset(4000-WidgetType-6)</onfocus>
 			<onfocus>Skin.Reset(4000-WidgetType-7)</onfocus>
 			<onfocus>Skin.Reset(4000-WidgetType-8)</onfocus>
-			<onfocus>Skin.SetString(5000-WidgetAction-1,ActivateWindow(Music,musicdb://recentlyplayedalbums/,return))</onfocus>
-			<onfocus>Skin.SetString(5000-WidgetAction-2,ActivateWindow(Music,musicdb://recentlyaddedalbums/,return))</onfocus>
-			<onfocus>Skin.SetString(5000-WidgetAction-3,ActivateWindow(Music,special://skin/extras/music/YourAlbums.xsp,return))</onfocus>
-			<onfocus>Skin.SetString(5000-WidgetAction-4,ActivateWindow(Music,special://skin/extras/music/YourArtists.xsp,return))</onfocus>
-			<onfocus>Skin.SetString(5000-WidgetAction-5,ActivateWindow(Music,musicdb://genres/,return))</onfocus>
+			<onfocus>Skin.SetString(5000-WidgetAction-1,Music)</onfocus>
+			<onfocus>Skin.SetString(5000-WidgetAction-2,Music)</onfocus>
+			<onfocus>Skin.SetString(5000-WidgetAction-3,Music)</onfocus>
+			<onfocus>Skin.SetString(5000-WidgetAction-4,Music)</onfocus>
+			<onfocus>Skin.SetString(5000-WidgetAction-5,Music)</onfocus>
 			<onfocus>Skin.Reset(5000-WidgetAction-6)</onfocus>
 			<onfocus>Skin.Reset(5000-WidgetAction-7)</onfocus>
 			<onfocus>Skin.Reset(5000-WidgetAction-8)</onfocus>
@@ -292,7 +292,7 @@
 			<onfocus>Skin.Reset(5000-WidgetType-6)</onfocus>
 			<onfocus>Skin.Reset(5000-WidgetType-7)</onfocus>
 			<onfocus>Skin.Reset(5000-WidgetType-8)</onfocus>
-			<onfocus>Skin.SetString(6000-WidgetAction-1,ActivateWindow(Games,addons://sources/game/,return))</onfocus>
+			<onfocus>Skin.SetString(6000-WidgetAction-1,Games)</onfocus>
 			<onfocus>Skin.Reset(6000-WidgetAction-2)</onfocus>
 			<onfocus>Skin.Reset(6000-WidgetAction-3)</onfocus>
 			<onfocus>Skin.Reset(6000-WidgetAction-4)</onfocus>
@@ -348,7 +348,7 @@
 			<onfocus>Skin.Reset(6000-WidgetType-6)</onfocus>
 			<onfocus>Skin.Reset(6000-WidgetType-7)</onfocus>
 			<onfocus>Skin.Reset(6000-WidgetType-8)</onfocus>
-			<onfocus>Skin.SetString(7000-WidgetAction-1,ActivateWindow(Programs,addons://sources/executable/,return))</onfocus>
+			<onfocus>Skin.SetString(7000-WidgetAction-1,Programs)</onfocus>
 			<onfocus>Skin.Reset(7000-WidgetAction-2)</onfocus>
 			<onfocus>Skin.Reset(7000-WidgetAction-3)</onfocus>
 			<onfocus>Skin.Reset(7000-WidgetAction-4)</onfocus>
@@ -404,7 +404,7 @@
 			<onfocus>Skin.Reset(7000-WidgetType-6)</onfocus>
 			<onfocus>Skin.Reset(7000-WidgetType-7)</onfocus>
 			<onfocus>Skin.Reset(7000-WidgetType-8)</onfocus>
-			<onfocus>Skin.SetString(8000-WidgetAction-1,ActivateWindow(Pictures,addons://sources/image/,return))</onfocus>
+			<onfocus>Skin.SetString(8000-WidgetAction-1,Pictures)</onfocus>
 			<onfocus>Skin.Reset(8000-WidgetAction-2)</onfocus>
 			<onfocus>Skin.Reset(8000-WidgetAction-3)</onfocus>
 			<onfocus>Skin.Reset(8000-WidgetAction-4)</onfocus>

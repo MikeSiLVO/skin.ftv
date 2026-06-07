@@ -948,6 +948,86 @@
 		<value condition="String.IsEqual(Window(home).Property(SubMenu),7000)">$INFO[Skin.String(7000-WidgetLabel-8)]</value>
 		<value condition="String.IsEqual(Window(home).Property(SubMenu),8000)">$INFO[Skin.String(8000-WidgetLabel-8)]</value>
 	</variable>
+	<variable name="WidgetList-1">
+		<value condition="String.IsEqual(Window(home).Property(SubMenu),1000)">$INFO[Skin.String(1000-WidgetList-1)]</value>
+		<value condition="String.IsEqual(Window(home).Property(SubMenu),2000)">$INFO[Skin.String(2000-WidgetList-1)]</value>
+		<value condition="String.IsEqual(Window(home).Property(SubMenu),3000)">$INFO[Skin.String(3000-WidgetList-1)]</value>
+		<value condition="String.IsEqual(Window(home).Property(SubMenu),4000)">$INFO[Skin.String(4000-WidgetList-1)]</value>
+		<value condition="String.IsEqual(Window(home).Property(SubMenu),5000)">$INFO[Skin.String(5000-WidgetList-1)]</value>
+		<value condition="String.IsEqual(Window(home).Property(SubMenu),6000)">$INFO[Skin.String(6000-WidgetList-1)]</value>
+		<value condition="String.IsEqual(Window(home).Property(SubMenu),7000)">$INFO[Skin.String(7000-WidgetList-1)]</value>
+		<value condition="String.IsEqual(Window(home).Property(SubMenu),8000)">$INFO[Skin.String(8000-WidgetList-1)]</value>
+	</variable>
+	<variable name="WidgetList-2">
+		<value condition="String.IsEqual(Window(home).Property(SubMenu),1000)">$INFO[Skin.String(1000-WidgetList-2)]</value>
+		<value condition="String.IsEqual(Window(home).Property(SubMenu),2000)">$INFO[Skin.String(2000-WidgetList-2)]</value>
+		<value condition="String.IsEqual(Window(home).Property(SubMenu),3000)">$INFO[Skin.String(3000-WidgetList-2)]</value>
+		<value condition="String.IsEqual(Window(home).Property(SubMenu),4000)">$INFO[Skin.String(4000-WidgetList-2)]</value>
+		<value condition="String.IsEqual(Window(home).Property(SubMenu),5000)">$INFO[Skin.String(5000-WidgetList-2)]</value>
+		<value condition="String.IsEqual(Window(home).Property(SubMenu),6000)">$INFO[Skin.String(6000-WidgetList-2)]</value>
+		<value condition="String.IsEqual(Window(home).Property(SubMenu),7000)">$INFO[Skin.String(7000-WidgetList-2)]</value>
+		<value condition="String.IsEqual(Window(home).Property(SubMenu),8000)">$INFO[Skin.String(8000-WidgetList-2)]</value>
+	</variable>
+	<variable name="WidgetList-3">
+		<value condition="String.IsEqual(Window(home).Property(SubMenu),1000)">$INFO[Skin.String(1000-WidgetList-3)]</value>
+		<value condition="String.IsEqual(Window(home).Property(SubMenu),2000)">$INFO[Skin.String(2000-WidgetList-3)]</value>
+		<value condition="String.IsEqual(Window(home).Property(SubMenu),3000)">$INFO[Skin.String(3000-WidgetList-3)]</value>
+		<value condition="String.IsEqual(Window(home).Property(SubMenu),4000)">$INFO[Skin.String(4000-WidgetList-3)]</value>
+		<value condition="String.IsEqual(Window(home).Property(SubMenu),5000)">$INFO[Skin.String(5000-WidgetList-3)]</value>
+		<value condition="String.IsEqual(Window(home).Property(SubMenu),6000)">$INFO[Skin.String(6000-WidgetList-3)]</value>
+		<value condition="String.IsEqual(Window(home).Property(SubMenu),7000)">$INFO[Skin.String(7000-WidgetList-3)]</value>
+		<value condition="String.IsEqual(Window(home).Property(SubMenu),8000)">$INFO[Skin.String(8000-WidgetList-3)]</value>
+	</variable>
+	<variable name="WidgetList-4">
+		<value condition="String.IsEqual(Window(home).Property(SubMenu),1000)">$INFO[Skin.String(1000-WidgetList-4)]</value>
+		<value condition="String.IsEqual(Window(home).Property(SubMenu),2000)">$INFO[Skin.String(2000-WidgetList-4)]</value>
+		<value condition="String.IsEqual(Window(home).Property(SubMenu),3000)">$INFO[Skin.String(3000-WidgetList-4)]</value>
+		<value condition="String.IsEqual(Window(home).Property(SubMenu),4000)">$INFO[Skin.String(4000-WidgetList-4)]</value>
+		<value condition="String.IsEqual(Window(home).Property(SubMenu),5000)">$INFO[Skin.String(5000-WidgetList-4)]</value>
+		<value condition="String.IsEqual(Window(home).Property(SubMenu),6000)">$INFO[Skin.String(6000-WidgetList-4)]</value>
+		<value condition="String.IsEqual(Window(home).Property(SubMenu),7000)">$INFO[Skin.String(7000-WidgetList-4)]</value>
+		<value condition="String.IsEqual(Window(home).Property(SubMenu),8000)">$INFO[Skin.String(8000-WidgetList-4)]</value>
+	</variable>
+	<variable name="WidgetList-5">
+		<value condition="String.IsEqual(Window(home).Property(SubMenu),1000)">$INFO[Skin.String(1000-WidgetList-5)]</value>
+		<value condition="String.IsEqual(Window(home).Property(SubMenu),2000)">$INFO[Skin.String(2000-WidgetList-5)]</value>
+		<value condition="String.IsEqual(Window(home).Property(SubMenu),3000)">$INFO[Skin.String(3000-WidgetList-5)]</value>
+		<value condition="String.IsEqual(Window(home).Property(SubMenu),4000)">$INFO[Skin.String(4000-WidgetList-5)]</value>
+		<value condition="String.IsEqual(Window(home).Property(SubMenu),5000)">$INFO[Skin.String(5000-WidgetList-5)]</value>
+		<value condition="String.IsEqual(Window(home).Property(SubMenu),6000)">$INFO[Skin.String(6000-WidgetList-5)]</value>
+		<value condition="String.IsEqual(Window(home).Property(SubMenu),7000)">$INFO[Skin.String(7000-WidgetList-5)]</value>
+		<value condition="String.IsEqual(Window(home).Property(SubMenu),8000)">$INFO[Skin.String(8000-WidgetList-5)]</value>
+	</variable>
+	<variable name="WidgetList-6">
+		<value condition="String.IsEqual(Window(home).Property(SubMenu),1000)">$INFO[Skin.String(1000-WidgetList-6)]</value>
+		<value condition="String.IsEqual(Window(home).Property(SubMenu),2000)">$INFO[Skin.String(2000-WidgetList-6)]</value>
+		<value condition="String.IsEqual(Window(home).Property(SubMenu),3000)">$INFO[Skin.String(3000-WidgetList-6)]</value>
+		<value condition="String.IsEqual(Window(home).Property(SubMenu),4000)">$INFO[Skin.String(4000-WidgetList-6)]</value>
+		<value condition="String.IsEqual(Window(home).Property(SubMenu),5000)">$INFO[Skin.String(5000-WidgetList-6)]</value>
+		<value condition="String.IsEqual(Window(home).Property(SubMenu),6000)">$INFO[Skin.String(6000-WidgetList-6)]</value>
+		<value condition="String.IsEqual(Window(home).Property(SubMenu),7000)">$INFO[Skin.String(7000-WidgetList-6)]</value>
+		<value condition="String.IsEqual(Window(home).Property(SubMenu),8000)">$INFO[Skin.String(8000-WidgetList-6)]</value>
+	</variable>
+	<variable name="WidgetList-7">
+		<value condition="String.IsEqual(Window(home).Property(SubMenu),1000)">$INFO[Skin.String(1000-WidgetList-7)]</value>
+		<value condition="String.IsEqual(Window(home).Property(SubMenu),2000)">$INFO[Skin.String(2000-WidgetList-7)]</value>
+		<value condition="String.IsEqual(Window(home).Property(SubMenu),3000)">$INFO[Skin.String(3000-WidgetList-7)]</value>
+		<value condition="String.IsEqual(Window(home).Property(SubMenu),4000)">$INFO[Skin.String(4000-WidgetList-7)]</value>
+		<value condition="String.IsEqual(Window(home).Property(SubMenu),5000)">$INFO[Skin.String(5000-WidgetList-7)]</value>
+		<value condition="String.IsEqual(Window(home).Property(SubMenu),6000)">$INFO[Skin.String(6000-WidgetList-7)]</value>
+		<value condition="String.IsEqual(Window(home).Property(SubMenu),7000)">$INFO[Skin.String(7000-WidgetList-7)]</value>
+		<value condition="String.IsEqual(Window(home).Property(SubMenu),8000)">$INFO[Skin.String(8000-WidgetList-7)]</value>
+	</variable>
+	<variable name="WidgetList-8">
+		<value condition="String.IsEqual(Window(home).Property(SubMenu),1000)">$INFO[Skin.String(1000-WidgetList-8)]</value>
+		<value condition="String.IsEqual(Window(home).Property(SubMenu),2000)">$INFO[Skin.String(2000-WidgetList-8)]</value>
+		<value condition="String.IsEqual(Window(home).Property(SubMenu),3000)">$INFO[Skin.String(3000-WidgetList-8)]</value>
+		<value condition="String.IsEqual(Window(home).Property(SubMenu),4000)">$INFO[Skin.String(4000-WidgetList-8)]</value>
+		<value condition="String.IsEqual(Window(home).Property(SubMenu),5000)">$INFO[Skin.String(5000-WidgetList-8)]</value>
+		<value condition="String.IsEqual(Window(home).Property(SubMenu),6000)">$INFO[Skin.String(6000-WidgetList-8)]</value>
+		<value condition="String.IsEqual(Window(home).Property(SubMenu),7000)">$INFO[Skin.String(7000-WidgetList-8)]</value>
+		<value condition="String.IsEqual(Window(home).Property(SubMenu),8000)">$INFO[Skin.String(8000-WidgetList-8)]</value>
+	</variable>
 	<variable name="WidgetAction-1">
 		<value condition="String.IsEqual(Window(home).Property(SubMenu),1000)">$INFO[Skin.String(1000-WidgetAction-1)]</value>
 		<value condition="String.IsEqual(Window(home).Property(SubMenu),2000)">$INFO[Skin.String(2000-WidgetAction-1)]</value>
